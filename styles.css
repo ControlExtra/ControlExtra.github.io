@@ -1,12 +1,10 @@
 *, *::before, *::after {
+    box-sizing: border-box;
     font-family: "Space Grotesk", sans-serif;
 }
 
-html, body {
-    font-family: "Space Grotesk", sans-serif;
-}
 header {
-    background-color: red;
+    background-color: red !important;
     color: #ffffff;
     padding: 16px;
 }
